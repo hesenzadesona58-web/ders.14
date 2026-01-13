@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  height: 100vh;
+  width: 100%;
+  background-color: rgb(238, 181, 198);
+  /* display: flex; */
+}
+.container {
+  /* background-color: blue; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+}
+
+.cat-card {
+  /* background-color: burlywood; */
+  height: 80%;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  border: 4px solid rgb(230, 115, 182);
+  border-radius: 5%;
+}
+.cat-card-up {
+  background-color: cadetblue;
+  height: 50vh;
+  width: 50vh;
+}
+.cat-img {
+  height: 100%;
+  width: 100%;
+  /* border: 1 px solid blue; */
+  border-radius: 6%;
+}
+
+.cat-card-down {
+  height: 50vh;
+  width: 50vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: 6%;
+  align-items: center;
+  background-color: rgb(236, 184, 177);
+}
+
+.dog-card {
+  /* background-color: burlywood; */
+  height: 80%;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  border: 4px solid rgb(217, 115, 230);
+  border-radius: 5%;
+}
+.dog-card-up {
+  background-color: cadetblue;
+  height: 50vh;
+  width: 50vh;
+}
+.dog-img {
+  height: 100%;
+  width: 100%;
+  /* border: 1 px solid blue; */
+  border-radius: 1%;
+}
+
+.dog-card-down {
+  height: 50vh;
+  width: 50vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: 6%;
+  align-items: center;
+  background-color: rgb(236, 184, 177);
+}
